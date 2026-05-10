@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# APEX runtime artifacts
+results/*.json
+logs/*.log
+!results/.gitkeep
+!logs/.gitkeep
