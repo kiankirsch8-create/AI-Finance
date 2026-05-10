@@ -1,0 +1,45 @@
+{
+  "company_name": "NVIDIA Corp",
+  "sector": "Semiconductors",
+  "price": 142.5,
+  "technicals": {
+    "rsi_14": 58,
+    "macd": "bullish crossover, signal line cross 3 days ago",
+    "bollinger_bands": "mid-band squeeze tightening",
+    "volume_trend": "above 20-day average, accumulation pattern",
+    "moving_averages": {
+      "sma_20": 138.2,
+      "sma_50": 132.1,
+      "sma_200": 118.7
+    },
+    "support": [136.0, 128.5],
+    "resistance": [148.0, 155.5],
+    "fifty_two_week_range": [98.4, 152.9]
+  },
+  "news": [
+    {"date": "2026-05-08", "headline": "NVIDIA expands Blackwell shipments to hyperscalers, demand 'insatiable'"},
+    {"date": "2026-05-06", "headline": "Sovereign AI deal with EU consortium adds $4B multi-year backlog"},
+    {"date": "2026-05-04", "headline": "Antitrust probe in China widens to GPU export licensing"}
+  ],
+  "analysts": {
+    "consensus": "Strong Buy",
+    "avg_target": 175,
+    "num_analysts": 58,
+    "recent_changes": [
+      {"firm": "Morgan Stanley", "action": "Reiterate Overweight", "target": 180, "date": "2026-05-07"},
+      {"firm": "Goldman Sachs", "action": "Raise PT", "target": 185, "date": "2026-05-05"}
+    ]
+  },
+  "fundamentals": {
+    "pe_ttm": 38.4,
+    "ev_ebitda": 31.2,
+    "revenue_growth_yoy": "62%",
+    "gross_margin": "74%",
+    "operating_margin": "55%",
+    "earnings_history": ["beat", "beat", "beat", "beat"],
+    "cash": "38B",
+    "debt": "11B",
+    "buybacks_ttm": "25B"
+  },
+  "macro_context": "Fed in extended pause, 10Y yield 4.1% and rolling over, soft-landing narrative dominant. Sector rotation favoring quality mega-cap tech with AI exposure. Risk: China export controls escalating."
+}
